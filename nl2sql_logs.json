@@ -1,0 +1,18 @@
+[
+    {
+        "query": "How many users bought items above 1150 and what to predict from purchases?",
+        "sql": "SELECT COUNT(DISTINCT user_id) FROM Orders JOIN Products ON Orders.product_id = Products.id WHERE Products.price > 1150;",
+        "status": "Success",
+        "rows": 1,
+        "answer": "There are 2 users who bought items priced above 1150. Based on the data retrieved, there is not enough information to make specific predictions regarding future purchases.",
+        "timestamp": "2026-02-16T07:29:20.466679"
+    },
+    {
+        "query": "How many people brought products above 150 and what does that product tell about the person",
+        "sql": "SELECT u.name, p.name, p.category FROM Users u JOIN Orders o ON u.id = o.user_id JOIN Products p ON o.product_id = p.id WHERE p.price > 150;",
+        "status": "Success",
+        "rows": 11,
+        "answer": "There are 10 unique people who purchased products priced above 150.\n\nBased on the items they bought, these individuals appear to be interested in high-end technology and lifestyle upgrades:\n\n*   **Tech Enthusiasts & Professionals:** Several individuals (Alice, Bob, Diana, and George) purchased core electronics like laptops, smartphones, and monitors, suggesting a need for high-performance tools for work or personal use.\n*   **Creative Hobbyists:** Kevin and Laura purchased photography equipment (a digital camera and a drone), indicating an interest in visual arts or content creation.\n*   **Smart Home & Convenience Seekers:** Nancy and Oscar invested in home automation and smart appliances, such as a smart thermostat and a robot vacuum, showing a preference for modern, efficient living.\n*   **Gamers & Early Adopters:** Mike and Ian purchased a VR headset and a smartwatch, suggesting an interest in immersive entertainment and wearable technology.",
+        "timestamp": "2026-02-16T07:45:25.331277"
+    }
+]
