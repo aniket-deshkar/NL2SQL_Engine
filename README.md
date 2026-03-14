@@ -4,6 +4,8 @@ An intelligent database querying system that translates natural language questio
 
 ## Features
 
+![NL2SQL Working Example](NL2SQL%20Screenshot.png)
+
 - **Semantic Query Translation**: Uses a Large Language Model (configured globally) to map conversational English to complex SQL JOINs, aggregations, and filters.
 - **Database Agnostic Foundation**: The core `database.py` logic can be extended to support various SQL dialects.
 - **Robust Prompt Engineering**: The `generator.py` utilizes custom prompt templates infused with database schema context to ensure accurate query generation.
